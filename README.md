@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="Java, Spring Boot, React, TypeScript and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=A65E2E&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Java+%26+Spring+Boot;React+%26+TypeScript;REST+APIs+%26+Database+Design;Docker+%26+CI%2FCD;Build.+Learn.+Improve.+Repeat." />
+  <img alt="Java, Spring Boot, React, TypeScript and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=A65E2E&amp;center=true&amp;vCenter=true&amp;width=580&amp;height=40&amp;lines=Java+%26+Spring+Boot;React+%26+TypeScript;Build.+Learn.+Improve.+Repeat." />
 </p>
 
 <p align="center">
@@ -11,58 +11,50 @@
   <img alt="Based in Vietnam" src="https://img.shields.io/badge/Based%20in-Vietnam-A65E2E?style=for-the-badge&amp;logoColor=white" />
 </p>
 
-<p align="center">
-  <img width="85%" alt="Cozy coding corner — warm desk, coffee and animated terminal" src="./assets/cozy-coding.svg" />
-</p>
-
 ## About Me
 
-I'm **To Anh Tuan**, a developer focused on building practical, maintainable full-stack applications.
-
-- **Backend:** Java, Spring Boot, REST APIs and application security.
-- **Frontend:** React, TypeScript and responsive user interfaces.
-- **Currently building:** Cookora — an AI-assisted cooking and meal management platform.
-- **Currently learning:** system design, automated testing and DevOps practices.
-
-> Build with purpose. Learn with curiosity. Improve with consistency.
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <p>Hi, I'm <strong>Tuan</strong> — a full-stack developer focused on practical, maintainable software.</p>
+      <p>Currently building <strong>Cookora</strong>, an AI-assisted cooking platform.<br />
+      Exploring system design, automated testing and DevOps.</p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img width="290" alt="Cozy coding corner with an animated terminal, coffee and a little bear" src="./assets/cozy-coding.svg" />
+    </td>
+  </tr>
+</table>
 
 ## Tech Stack
 
-**Backend**
+<p align="center">
+  <strong>Languages &amp; Frameworks</strong><br />
+  <img alt="Java, Spring, JavaScript, TypeScript, React, Vite, HTML, CSS" src="https://skillicons.dev/icons?i=java,spring,js,ts,react,vite,html,css&amp;theme=dark&amp;perline=8" />
+</p>
 
-![Java, Spring](https://skillicons.dev/icons?i=java,spring&theme=dark)
-
-**Frontend**
-
-![HTML, CSS, JavaScript, TypeScript, React, Vite](https://skillicons.dev/icons?i=html,css,js,ts,react,vite&theme=dark)
-
-**Databases**
-
-![MySQL, PostgreSQL, MongoDB](https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark)
-
-**DevOps & Development Tools**
-
-![Git, GitHub, GitHub Actions, Docker, Postman, IntelliJ IDEA, VS Code](https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,idea,vscode&theme=dark)
+<p align="center">
+  <strong>Databases &amp; DevOps</strong><br />
+  <img alt="MySQL, PostgreSQL, MongoDB, Docker, Git, GitHub, GitHub Actions" src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,githubactions&amp;theme=dark&amp;perline=7" />
+</p>
 
 ## Featured Projects
 
-| Project | What it does | Status |
+| Project | Description | Core Stack |
 | :--- | :--- | :--- |
-| [**ClinicOS**](https://github.com/ToAnhTuan1806/clinic-management-system) | Clinic management, appointment booking, medical services and role-based access. | Team project |
-| **Cookora** | AI-assisted meal planning and cooking support. Mobile-first PWA. | In development |
-| **SmartExpense** | Personal expense management application. | Team project |
-| [**Project Holiday**](https://github.com/ToAnhTuan1806/Project_Holiday) | Personal web development project. | Personal project |
+| [**ClinicOS**](https://github.com/ToAnhTuan1806/clinic-management-system) | Clinic management · Team project | Spring Boot, React, MySQL |
+| **Cookora** | AI cooking assistant · In development | Spring Boot, React, PostgreSQL (planned) |
+| **SmartExpense** | Expense management · Team project | — |
+| [**Project Holiday**](https://github.com/ToAnhTuan1806/Project_Holiday) | Personal web project | — |
 
 ## GitHub Activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ToAnhTuan1806&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=C08A4B&amp;fire=A65E2E&amp;currStreakLabel=E4C3A8" />
-    <img width="495" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=ToAnhTuan1806&amp;theme=default&amp;hide_border=true&amp;background=00000000&amp;ring=A65E2E&amp;fire=C08A4B&amp;currStreakLabel=6D4C41" />
+    <img width="390" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=ToAnhTuan1806&amp;theme=default&amp;hide_border=true&amp;background=00000000&amp;ring=A65E2E&amp;fire=C08A4B&amp;currStreakLabel=6D4C41" />
   </picture>
 </p>
-
-### Contribution Snake
 
 <p align="center">
   <picture>
@@ -72,7 +64,8 @@ I'm **To Anh Tuan**, a developer focused on building practical, maintainable ful
   </picture>
 </p>
 
-### 3D Contribution Graph
+<details>
+  <summary><strong>View my 3D Contribution Graph</strong></summary>
 
 <p align="center">
   <picture>
@@ -81,12 +74,10 @@ I'm **To Anh Tuan**, a developer focused on building practical, maintainable ful
   </picture>
 </p>
 
+</details>
+
 ---
 
 <p align="center">
   <b>One feature at a time. One improvement every day.</b>
-</p>
-
-<p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2E1B15,50:563326,100:A65E2E&amp;height=95&amp;section=footer" />
 </p>
